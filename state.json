@@ -57,7 +57,7 @@
           "price": 1700
         },
         "DTYN|37675|20261218|PRIME": {
-          "status": 3,
+          "status": 2,
           "price": 1850
         },
         "DTYN|37675|20261218|CLASSIC": {
@@ -94,7 +94,7 @@
         },
         "PVLE|80837|20261219|CLASSIC": {
           "status": 2,
-          "price": 1400
+          "price": 1500
         },
         "PVLE|80838|20261219|CLASSIC": {
           "status": 2,
@@ -474,7 +474,7 @@
           "price": 550
         },
         "USEB|76243|20261217|LUX PLUS": {
-          "status": 2,
+          "status": 1,
           "price": 590
         },
         "USEB|76244|20261217|LUX": {
@@ -1653,11 +1653,11 @@
           "price": 670
         },
         "PGND|44797|20261220|RECLINER": {
-          "status": 2,
+          "status": 1,
           "price": 1120
         },
         "PGND|44797|20261220|PRIME": {
-          "status": 3,
+          "status": 2,
           "price": 740
         },
         "PGND|44797|20261220|CLASSIC": {
@@ -17368,7 +17368,7 @@
           "soldOutSince": "2026-11-24T05:48:50.356Z"
         }
       },
-      "lastCheckedAt": "2026-11-29T15:10:13.360Z",
+      "lastCheckedAt": "2026-11-29T15:36:17.883Z",
       "lastResult": "141 matching show(s), 0 change(s)"
     },
     "doomsday-ncr-district": {
@@ -18176,7 +18176,7 @@
     "doomsday-dtyn-pxl-bms": {
       "dates": [],
       "cats": {},
-      "lastCheckedAt": "2026-11-29T15:10:13.360Z",
+      "lastCheckedAt": "2026-11-29T15:36:17.883Z",
       "lastResult": "0 matching show(s), 0 change(s)"
     },
     "doomsday-dtyn-pxl-district": {
@@ -18189,7 +18189,7 @@
       "dates": [],
       "cats": {},
       "lastResult": "seats: 20 matching show(s) on BookMyShow, but District is unreadable from this network (no data), so seat maps can't be checked",
-      "lastCheckedAt": "2026-11-29T15:10:13.397Z"
+      "lastCheckedAt": "2026-11-29T15:36:17.916Z"
     },
     "doomsday-seats-noida-classes": {
       "dates": [
@@ -18494,14 +18494,14 @@
           "price": 1000
         }
       },
-      "lastCheckedAt": "2026-11-29T15:10:13.360Z",
+      "lastCheckedAt": "2026-11-29T15:36:17.883Z",
       "lastResult": "20 matching show(s), 0 change(s)"
     }
   },
   "health": {
     "fails": 0,
     "warned": false,
-    "okStreak": 284
+    "okStreak": 285
   },
   "meta": {
     "lastSummary": "2026-11-29"
