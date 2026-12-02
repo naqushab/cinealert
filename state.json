@@ -944,7 +944,7 @@
           "soldOutSince": "2026-11-25T19:26:34.808Z"
         },
         "IOMG|80069|20261218|Royale": {
-          "status": 2,
+          "status": 3,
           "price": 470
         },
         "IOMG|80069|20261218|Club": {
@@ -1305,7 +1305,7 @@
           "price": 590
         },
         "WVND|204661|20261219|Classic": {
-          "status": 3,
+          "status": 2,
           "price": 660
         },
         "WVND|204661|20261219|PLATINUM (PKG)": {
@@ -17373,7 +17373,7 @@
           "soldOutSince": "2026-11-24T05:48:50.356Z"
         }
       },
-      "lastCheckedAt": "2026-12-02T05:13:09.501Z",
+      "lastCheckedAt": "2026-12-02T05:51:22.662Z",
       "lastResult": "141 matching show(s), 0 change(s)"
     },
     "doomsday-ncr-district": {
@@ -17394,7 +17394,7 @@
         },
         "D1024358|37625|20261217|CLASSIC": {
           "status": 3,
-          "price": 1800
+          "price": 1900
         },
         "D1024358|37626|20261217|CLASSIC": {
           "status": 3,
@@ -17435,6 +17435,10 @@
         "D1024358|37677|20261218|CLASSIC": {
           "status": 3,
           "price": 1900
+        },
+        "D1024358|37677|20261218|PRIME": {
+          "status": 1,
+          "price": 2050
         },
         "D1024358|37679|20261218|CLASSIC": {
           "status": 3,
@@ -17484,11 +17488,6 @@
           "status": 0,
           "price": 2050,
           "soldOutSince": "2026-12-01T15:57:36.487Z"
-        },
-        "D1024358|37677|20261218|PRIME": {
-          "status": 0,
-          "price": 2050,
-          "soldOutSince": "2026-11-29T13:46:27.484Z"
         },
         "D1024358|37626|20261217|PRIME": {
           "status": 0,
@@ -18176,26 +18175,26 @@
           "soldOutSince": "2026-11-24T05:48:50.356Z"
         }
       },
-      "lastCheckedAt": "2026-12-01T22:37:48.869Z",
-      "lastResult": "partial check, nothing compared (no data)"
+      "lastCheckedAt": "2026-12-02T05:51:22.662Z",
+      "lastResult": "20 matching show(s), 0 change(s)"
     },
     "doomsday-dtyn-pxl-bms": {
       "dates": [],
       "cats": {},
-      "lastCheckedAt": "2026-12-02T05:13:09.501Z",
+      "lastCheckedAt": "2026-12-02T05:51:22.662Z",
       "lastResult": "0 matching show(s), 0 change(s)"
     },
     "doomsday-dtyn-pxl-district": {
       "dates": [],
       "cats": {},
-      "lastCheckedAt": "2026-12-01T22:37:48.869Z",
-      "lastResult": "partial check, nothing compared (no data)"
+      "lastCheckedAt": "2026-12-02T05:51:22.662Z",
+      "lastResult": "0 matching show(s), 0 change(s)"
     },
     "doomsday-seats-noida": {
       "dates": [],
       "cats": {},
-      "lastResult": "seats: 20 matching show(s) on BookMyShow, but District is unreadable from this network (no data), so seat maps can't be checked",
-      "lastCheckedAt": "2026-12-02T05:13:09.544Z"
+      "lastResult": "seats: 20 show(s), 20 seat map(s) read, 20 unreadable, 0 new hit(s)",
+      "lastCheckedAt": "2026-12-02T05:58:54.738Z"
     },
     "doomsday-seats-noida-classes": {
       "dates": [
@@ -18500,14 +18499,14 @@
           "price": 1000
         }
       },
-      "lastCheckedAt": "2026-12-02T05:13:09.501Z",
+      "lastCheckedAt": "2026-12-02T05:51:22.662Z",
       "lastResult": "20 matching show(s), 0 change(s)"
     }
   },
   "health": {
     "fails": 0,
     "warned": false,
-    "okStreak": 421
+    "okStreak": 422
   },
   "meta": {
     "lastSummary": "2026-12-01"
