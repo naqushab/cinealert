@@ -17,9 +17,8 @@
           "price": 1800
         },
         "DTYN|37625|20261217|PRIME": {
-          "status": 0,
-          "price": 2050,
-          "soldOutSince": "2026-12-02T03:07:30.815Z"
+          "status": 1,
+          "price": 2050
         },
         "DTYN|37625|20261217|CLASSIC": {
           "status": 3,
@@ -1306,7 +1305,7 @@
           "price": 590
         },
         "WVND|204661|20261219|Classic": {
-          "status": 3,
+          "status": 2,
           "price": 660
         },
         "WVND|204661|20261219|PLATINUM (PKG)": {
@@ -17374,7 +17373,7 @@
           "soldOutSince": "2026-11-24T05:48:50.356Z"
         }
       },
-      "lastCheckedAt": "2026-12-02T03:28:16.330Z",
+      "lastCheckedAt": "2026-12-02T03:54:34.280Z",
       "lastResult": "141 matching show(s), 0 change(s)"
     },
     "doomsday-ncr-district": {
@@ -18183,7 +18182,7 @@
     "doomsday-dtyn-pxl-bms": {
       "dates": [],
       "cats": {},
-      "lastCheckedAt": "2026-12-02T03:28:16.330Z",
+      "lastCheckedAt": "2026-12-02T03:54:34.280Z",
       "lastResult": "0 matching show(s), 0 change(s)"
     },
     "doomsday-dtyn-pxl-district": {
@@ -18196,7 +18195,7 @@
       "dates": [],
       "cats": {},
       "lastResult": "seats: 20 matching show(s) on BookMyShow, but District is unreadable from this network (no data), so seat maps can't be checked",
-      "lastCheckedAt": "2026-12-02T03:28:16.365Z"
+      "lastCheckedAt": "2026-12-02T03:54:34.317Z"
     },
     "doomsday-seats-noida-classes": {
       "dates": [
@@ -18501,14 +18500,14 @@
           "price": 1000
         }
       },
-      "lastCheckedAt": "2026-12-02T03:28:16.330Z",
+      "lastCheckedAt": "2026-12-02T03:54:34.280Z",
       "lastResult": "20 matching show(s), 0 change(s)"
     }
   },
   "health": {
     "fails": 0,
     "warned": false,
-    "okStreak": 417
+    "okStreak": 418
   },
   "meta": {
     "lastSummary": "2026-12-01"
