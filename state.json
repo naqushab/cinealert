@@ -113,7 +113,7 @@
           "price": 1700
         },
         "PVLE|80845|20261220|CLASSIC": {
-          "status": 3,
+          "status": 2,
           "price": 1700
         },
         "DTYN|37642|20261217|XTRA LEGROOM": {
@@ -1306,7 +1306,7 @@
           "price": 590
         },
         "WVND|204661|20261219|Classic": {
-          "status": 2,
+          "status": 3,
           "price": 660
         },
         "WVND|204661|20261219|PLATINUM (PKG)": {
@@ -17374,7 +17374,7 @@
           "soldOutSince": "2026-11-24T05:48:50.356Z"
         }
       },
-      "lastCheckedAt": "2026-12-02T13:33:09.621Z",
+      "lastCheckedAt": "2026-12-02T14:07:29.793Z",
       "lastResult": "141 matching show(s), 0 change(s)"
     },
     "doomsday-ncr-district": {
@@ -17430,7 +17430,7 @@
           "price": 1800
         },
         "D1024358|37675|20261218|PRIME": {
-          "status": 3,
+          "status": 2,
           "price": 1950
         },
         "D1024358|37677|20261218|CLASSIC": {
@@ -18176,26 +18176,26 @@
           "soldOutSince": "2026-11-24T05:48:50.356Z"
         }
       },
-      "lastCheckedAt": "2026-12-02T12:10:24.382Z",
-      "lastResult": "partial check, nothing compared (no data)"
+      "lastCheckedAt": "2026-12-02T14:07:29.793Z",
+      "lastResult": "20 matching show(s), 0 change(s)"
     },
     "doomsday-dtyn-pxl-bms": {
       "dates": [],
       "cats": {},
-      "lastCheckedAt": "2026-12-02T13:33:09.621Z",
+      "lastCheckedAt": "2026-12-02T14:07:29.793Z",
       "lastResult": "0 matching show(s), 0 change(s)"
     },
     "doomsday-dtyn-pxl-district": {
       "dates": [],
       "cats": {},
-      "lastCheckedAt": "2026-12-02T12:10:24.382Z",
-      "lastResult": "partial check, nothing compared (no data)"
+      "lastCheckedAt": "2026-12-02T14:07:29.793Z",
+      "lastResult": "0 matching show(s), 0 change(s)"
     },
     "doomsday-seats-noida": {
       "dates": [],
       "cats": {},
-      "lastResult": "seats: 20 matching show(s) on BookMyShow, but District is unreadable from this network (no data), so seat maps can't be checked",
-      "lastCheckedAt": "2026-12-02T13:33:09.647Z"
+      "lastResult": "seats: 20 show(s), 20 seat map(s) read, 20 unreadable, 0 new hit(s)",
+      "lastCheckedAt": "2026-12-02T14:15:02.954Z"
     },
     "doomsday-seats-noida-classes": {
       "dates": [
@@ -18500,14 +18500,14 @@
           "price": 1000
         }
       },
-      "lastCheckedAt": "2026-12-02T13:33:09.621Z",
+      "lastCheckedAt": "2026-12-02T14:07:29.793Z",
       "lastResult": "20 matching show(s), 0 change(s)"
     }
   },
   "health": {
     "fails": 0,
     "warned": false,
-    "okStreak": 439
+    "okStreak": 440
   },
   "meta": {
     "lastSummary": "2026-12-01"
