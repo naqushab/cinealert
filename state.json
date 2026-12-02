@@ -944,7 +944,7 @@
           "soldOutSince": "2026-11-25T19:26:34.808Z"
         },
         "IOMG|80069|20261218|Royale": {
-          "status": 3,
+          "status": 2,
           "price": 470
         },
         "IOMG|80069|20261218|Club": {
@@ -17373,7 +17373,7 @@
           "soldOutSince": "2026-11-24T05:48:50.356Z"
         }
       },
-      "lastCheckedAt": "2026-12-02T04:20:55.441Z",
+      "lastCheckedAt": "2026-12-02T04:46:58.963Z",
       "lastResult": "141 matching show(s), 0 change(s)"
     },
     "doomsday-ncr-district": {
@@ -18182,7 +18182,7 @@
     "doomsday-dtyn-pxl-bms": {
       "dates": [],
       "cats": {},
-      "lastCheckedAt": "2026-12-02T04:20:55.441Z",
+      "lastCheckedAt": "2026-12-02T04:46:58.963Z",
       "lastResult": "0 matching show(s), 0 change(s)"
     },
     "doomsday-dtyn-pxl-district": {
@@ -18195,7 +18195,7 @@
       "dates": [],
       "cats": {},
       "lastResult": "seats: 20 matching show(s) on BookMyShow, but District is unreadable from this network (no data), so seat maps can't be checked",
-      "lastCheckedAt": "2026-12-02T04:20:55.476Z"
+      "lastCheckedAt": "2026-12-02T04:46:58.997Z"
     },
     "doomsday-seats-noida-classes": {
       "dates": [
@@ -18500,14 +18500,14 @@
           "price": 1000
         }
       },
-      "lastCheckedAt": "2026-12-02T04:20:55.441Z",
+      "lastCheckedAt": "2026-12-02T04:46:58.963Z",
       "lastResult": "20 matching show(s), 0 change(s)"
     }
   },
   "health": {
     "fails": 0,
     "warned": false,
-    "okStreak": 419
+    "okStreak": 420
   },
   "meta": {
     "lastSummary": "2026-12-01"
