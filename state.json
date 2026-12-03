@@ -259,6 +259,11 @@
           "price": 2200,
           "soldOutSince": "2026-11-23T05:10:53.658Z"
         },
+        "DTYN|37477|20261217|PRIME": {
+          "status": 0,
+          "price": 1000,
+          "soldOutSince": "2026-11-23T05:10:53.658Z"
+        },
         "DTYN|37477|20261217|XTRA LEGROOM": {
           "status": 0,
           "price": 1000,
@@ -267,11 +272,6 @@
         "DTYN|37477|20261217|CLASSIC": {
           "status": 1,
           "price": 1000
-        },
-        "DTYN|37477|20261217|PRIME": {
-          "status": 0,
-          "price": 1000,
-          "soldOutSince": "2026-11-23T05:10:53.658Z"
         },
         "DTYN|37634|20261217|RECLINER": {
           "status": 0,
@@ -363,11 +363,6 @@
           "price": 2200,
           "soldOutSince": "2026-11-23T05:10:53.658Z"
         },
-        "DTYN|37479|20261217|XTRA LEGROOM": {
-          "status": 0,
-          "price": 1000,
-          "soldOutSince": "2026-11-23T05:10:53.658Z"
-        },
         "DTYN|37479|20261217|CLASSIC": {
           "status": 2,
           "price": 1000
@@ -376,6 +371,11 @@
           "status": 0,
           "price": 1000,
           "soldOutSince": "2026-11-30T13:08:03.685Z"
+        },
+        "DTYN|37479|20261217|XTRA LEGROOM": {
+          "status": 0,
+          "price": 1000,
+          "soldOutSince": "2026-11-23T05:10:53.658Z"
         },
         "DTYN|37636|20261217|RECLINER": {
           "status": 0,
@@ -692,16 +692,16 @@
           "price": 2200,
           "soldOutSince": "2026-11-23T05:10:53.658Z"
         },
+        "DTYN|37482|20261218|XTRA LEGROOM": {
+          "status": 0,
+          "price": 1000,
+          "soldOutSince": "2026-11-23T05:10:53.658Z"
+        },
         "DTYN|37482|20261218|CLASSIC": {
           "status": 2,
           "price": 1000
         },
         "DTYN|37482|20261218|PRIME": {
-          "status": 0,
-          "price": 1000,
-          "soldOutSince": "2026-11-23T05:10:53.658Z"
-        },
-        "DTYN|37482|20261218|XTRA LEGROOM": {
           "status": 0,
           "price": 1000,
           "soldOutSince": "2026-11-23T05:10:53.658Z"
@@ -743,11 +743,6 @@
           "status": 1,
           "price": 2200
         },
-        "DTYN|37483|20261218|PRIME": {
-          "status": 0,
-          "price": 1000,
-          "soldOutSince": "2026-11-23T05:10:53.658Z"
-        },
         "DTYN|37483|20261218|XTRA LEGROOM": {
           "status": 0,
           "price": 1000,
@@ -756,6 +751,11 @@
         "DTYN|37483|20261218|CLASSIC": {
           "status": 2,
           "price": 1000
+        },
+        "DTYN|37483|20261218|PRIME": {
+          "status": 0,
+          "price": 1000,
+          "soldOutSince": "2026-11-23T05:10:53.658Z"
         },
         "DTYN|37650|20261218|RECLINER": {
           "status": 0,
@@ -794,6 +794,11 @@
           "price": 2200,
           "soldOutSince": "2026-11-23T05:10:53.658Z"
         },
+        "DTYN|37484|20261218|PRIME": {
+          "status": 0,
+          "price": 1000,
+          "soldOutSince": "2026-11-23T05:10:53.658Z"
+        },
         "DTYN|37484|20261218|XTRA LEGROOM": {
           "status": 0,
           "price": 1000,
@@ -802,11 +807,6 @@
         "DTYN|37484|20261218|CLASSIC": {
           "status": 2,
           "price": 1000
-        },
-        "DTYN|37484|20261218|PRIME": {
-          "status": 0,
-          "price": 1000,
-          "soldOutSince": "2026-11-23T05:10:53.658Z"
         },
         "DTYN|37651|20261218|RECLINER": {
           "status": 0,
@@ -846,6 +846,11 @@
           "price": 2200,
           "soldOutSince": "2026-11-23T05:10:53.658Z"
         },
+        "DTYN|37485|20261218|PRIME": {
+          "status": 0,
+          "price": 1000,
+          "soldOutSince": "2026-12-02T16:28:44.435Z"
+        },
         "DTYN|37485|20261218|XTRA LEGROOM": {
           "status": 1,
           "price": 1000
@@ -853,63 +858,6 @@
         "DTYN|37485|20261218|CLASSIC": {
           "status": 3,
           "price": 1000
-        },
-        "DTYN|37485|20261218|PRIME": {
-          "status": 0,
-          "price": 1000,
-          "soldOutSince": "2026-12-02T16:28:44.435Z"
-        },
-        "PGND|44743|20261218|RECLINER": {
-          "status": 0,
-          "price": 1120,
-          "soldOutSince": "2026-11-23T05:10:53.658Z"
-        },
-        "PGND|44743|20261218|PRIME": {
-          "status": 1,
-          "price": 790
-        },
-        "PGND|44743|20261218|CLASSIC": {
-          "status": 3,
-          "price": 720
-        },
-        "PGND|44744|20261218|RECLINER": {
-          "status": 0,
-          "price": 1120,
-          "soldOutSince": "2026-11-23T05:10:53.658Z"
-        },
-        "PGND|44744|20261218|PRIME": {
-          "status": 1,
-          "price": 790
-        },
-        "PGND|44744|20261218|CLASSIC": {
-          "status": 2,
-          "price": 720
-        },
-        "PGND|44745|20261218|RECLINER": {
-          "status": 0,
-          "price": 1120,
-          "soldOutSince": "2026-11-23T05:10:53.658Z"
-        },
-        "PGND|44745|20261218|PRIME": {
-          "status": 1,
-          "price": 790
-        },
-        "PGND|44745|20261218|CLASSIC": {
-          "status": 2,
-          "price": 720
-        },
-        "PGND|44746|20261218|RECLINER": {
-          "status": 0,
-          "price": 1120,
-          "soldOutSince": "2026-11-23T05:10:53.658Z"
-        },
-        "PGND|44746|20261218|PRIME": {
-          "status": 1,
-          "price": 790
-        },
-        "PGND|44746|20261218|CLASSIC": {
-          "status": 3,
-          "price": 720
         },
         "USEB|76248|20261218|LUX": {
           "status": 3,
@@ -1058,6 +1006,10 @@
           "price": 2200,
           "soldOutSince": "2026-11-23T05:10:53.658Z"
         },
+        "DTYN|37486|20261219|CLASSIC": {
+          "status": 2,
+          "price": 1000
+        },
         "DTYN|37486|20261219|PRIME": {
           "status": 0,
           "price": 1000,
@@ -1067,10 +1019,6 @@
           "status": 0,
           "price": 1000,
           "soldOutSince": "2026-11-23T05:10:53.658Z"
-        },
-        "DTYN|37486|20261219|CLASSIC": {
-          "status": 2,
-          "price": 1000
         },
         "DTYN|37652|20261219|RECLINER": {
           "status": 0,
@@ -1110,6 +1058,10 @@
           "price": 2200,
           "soldOutSince": "2026-11-24T02:57:04.097Z"
         },
+        "DTYN|37487|20261219|CLASSIC": {
+          "status": 2,
+          "price": 1000
+        },
         "DTYN|37487|20261219|PRIME": {
           "status": 0,
           "price": 1000,
@@ -1119,10 +1071,6 @@
           "status": 0,
           "price": 1000,
           "soldOutSince": "2026-11-23T05:10:53.658Z"
-        },
-        "DTYN|37487|20261219|CLASSIC": {
-          "status": 2,
-          "price": 1000
         },
         "DTYN|37653|20261219|RECLINER": {
           "status": 1,
@@ -1446,15 +1394,15 @@
           "status": 3,
           "price": 2200
         },
-        "DTYN|37531|20261220|PRIME": {
-          "status": 3,
-          "price": 1000
-        },
         "DTYN|37531|20261220|XTRA LEGROOM": {
           "status": 3,
           "price": 1000
         },
         "DTYN|37531|20261220|CLASSIC": {
+          "status": 3,
+          "price": 1000
+        },
+        "DTYN|37531|20261220|PRIME": {
           "status": 3,
           "price": 1000
         },
@@ -1477,11 +1425,6 @@
           "price": 2200,
           "soldOutSince": "2026-11-23T05:10:53.658Z"
         },
-        "DTYN|37491|20261220|PRIME": {
-          "status": 0,
-          "price": 1000,
-          "soldOutSince": "2026-11-23T05:10:53.658Z"
-        },
         "DTYN|37491|20261220|XTRA LEGROOM": {
           "status": 0,
           "price": 1000,
@@ -1490,6 +1433,11 @@
         "DTYN|37491|20261220|CLASSIC": {
           "status": 3,
           "price": 1000
+        },
+        "DTYN|37491|20261220|PRIME": {
+          "status": 0,
+          "price": 1000,
+          "soldOutSince": "2026-11-23T05:10:53.658Z"
         },
         "DTYN|37656|20261220|RECLINER": {
           "status": 0,
@@ -1528,6 +1476,11 @@
           "status": 1,
           "price": 2200
         },
+        "DTYN|37492|20261220|PRIME": {
+          "status": 0,
+          "price": 1000,
+          "soldOutSince": "2026-11-25T08:43:52.782Z"
+        },
         "DTYN|37492|20261220|XTRA LEGROOM": {
           "status": 0,
           "price": 1000,
@@ -1536,11 +1489,6 @@
         "DTYN|37492|20261220|CLASSIC": {
           "status": 2,
           "price": 1000
-        },
-        "DTYN|37492|20261220|PRIME": {
-          "status": 0,
-          "price": 1000,
-          "soldOutSince": "2026-11-25T08:43:52.782Z"
         },
         "DTYN|37657|20261220|RECLINER": {
           "status": 0,
@@ -1580,6 +1528,11 @@
           "price": 2200,
           "soldOutSince": "2026-11-24T05:48:50.356Z"
         },
+        "DTYN|37493|20261220|PRIME": {
+          "status": 0,
+          "price": 1000,
+          "soldOutSince": "2026-11-23T05:10:53.658Z"
+        },
         "DTYN|37493|20261220|XTRA LEGROOM": {
           "status": 0,
           "price": 1000,
@@ -1588,11 +1541,6 @@
         "DTYN|37493|20261220|CLASSIC": {
           "status": 2,
           "price": 1000
-        },
-        "DTYN|37493|20261220|PRIME": {
-          "status": 0,
-          "price": 1000,
-          "soldOutSince": "2026-11-23T05:10:53.658Z"
         },
         "DTYN|37658|20261220|RECLINER": {
           "status": 1,
@@ -1630,11 +1578,6 @@
           "price": 2200,
           "soldOutSince": "2026-11-23T05:10:53.658Z"
         },
-        "DTYN|37494|20261220|XTRA LEGROOM": {
-          "status": 0,
-          "price": 1000,
-          "soldOutSince": "2026-11-23T05:10:53.658Z"
-        },
         "DTYN|37494|20261220|CLASSIC": {
           "status": 3,
           "price": 1000
@@ -1643,6 +1586,11 @@
           "status": 0,
           "price": 1000,
           "soldOutSince": "2026-12-02T22:37:57.116Z"
+        },
+        "DTYN|37494|20261220|XTRA LEGROOM": {
+          "status": 0,
+          "price": 1000,
+          "soldOutSince": "2026-11-23T05:10:53.658Z"
         },
         "DTYN|37659|20261220|RECLINER": {
           "status": 1,
@@ -1676,6 +1624,10 @@
           "status": 2,
           "price": 2200
         },
+        "DTYN|37495|20261220|CLASSIC": {
+          "status": 3,
+          "price": 1000
+        },
         "DTYN|37495|20261220|PRIME": {
           "status": 1,
           "price": 1000
@@ -1683,62 +1635,6 @@
         "DTYN|37495|20261220|XTRA LEGROOM": {
           "status": 1,
           "price": 1000
-        },
-        "DTYN|37495|20261220|CLASSIC": {
-          "status": 3,
-          "price": 1000
-        },
-        "PGND|44794|20261220|RECLINER": {
-          "status": 0,
-          "price": 1120,
-          "soldOutSince": "2026-11-23T05:10:53.658Z"
-        },
-        "PGND|44794|20261220|PRIME": {
-          "status": 1,
-          "price": 790
-        },
-        "PGND|44794|20261220|CLASSIC": {
-          "status": 3,
-          "price": 720
-        },
-        "PGND|44795|20261220|RECLINER": {
-          "status": 0,
-          "price": 1070,
-          "soldOutSince": "2026-11-23T05:10:53.658Z"
-        },
-        "PGND|44795|20261220|PRIME": {
-          "status": 1,
-          "price": 790
-        },
-        "PGND|44795|20261220|CLASSIC": {
-          "status": 3,
-          "price": 720
-        },
-        "PGND|44796|20261220|RECLINER": {
-          "status": 0,
-          "price": 1120,
-          "soldOutSince": "2026-11-23T05:10:53.658Z"
-        },
-        "PGND|44796|20261220|PRIME": {
-          "status": 1,
-          "price": 790
-        },
-        "PGND|44796|20261220|CLASSIC": {
-          "status": 3,
-          "price": 670
-        },
-        "PGND|44797|20261220|RECLINER": {
-          "status": 0,
-          "price": 1120,
-          "soldOutSince": "2026-12-01T15:26:21.578Z"
-        },
-        "PGND|44797|20261220|PRIME": {
-          "status": 2,
-          "price": 740
-        },
-        "PGND|44797|20261220|CLASSIC": {
-          "status": 3,
-          "price": 670
         },
         "USEB|76258|20261220|LUX": {
           "status": 3,
@@ -1847,6 +1743,126 @@
         "WATG|5377|20261220|GOLD RECLINER": {
           "status": 2,
           "price": 800
+        },
+        "PGND|44743|20261218|RECLINER": {
+          "status": 0,
+          "price": 1120,
+          "soldOutSince": "2026-11-23T05:10:53.658Z"
+        },
+        "PGND|44743|20261218|PRIME": {
+          "status": 0,
+          "price": 790,
+          "soldOutSince": "2026-12-03T19:05:30.904Z"
+        },
+        "PGND|44743|20261218|CLASSIC": {
+          "status": 0,
+          "price": 720,
+          "soldOutSince": "2026-12-03T19:05:30.904Z"
+        },
+        "PGND|44744|20261218|RECLINER": {
+          "status": 0,
+          "price": 1120,
+          "soldOutSince": "2026-11-23T05:10:53.658Z"
+        },
+        "PGND|44744|20261218|PRIME": {
+          "status": 0,
+          "price": 790,
+          "soldOutSince": "2026-12-03T19:05:30.904Z"
+        },
+        "PGND|44744|20261218|CLASSIC": {
+          "status": 0,
+          "price": 720,
+          "soldOutSince": "2026-12-03T19:05:30.904Z"
+        },
+        "PGND|44745|20261218|RECLINER": {
+          "status": 0,
+          "price": 1120,
+          "soldOutSince": "2026-11-23T05:10:53.658Z"
+        },
+        "PGND|44745|20261218|PRIME": {
+          "status": 0,
+          "price": 790,
+          "soldOutSince": "2026-12-03T19:05:30.904Z"
+        },
+        "PGND|44745|20261218|CLASSIC": {
+          "status": 0,
+          "price": 720,
+          "soldOutSince": "2026-12-03T19:05:30.904Z"
+        },
+        "PGND|44746|20261218|RECLINER": {
+          "status": 0,
+          "price": 1120,
+          "soldOutSince": "2026-11-23T05:10:53.658Z"
+        },
+        "PGND|44746|20261218|PRIME": {
+          "status": 0,
+          "price": 790,
+          "soldOutSince": "2026-12-03T19:05:30.904Z"
+        },
+        "PGND|44746|20261218|CLASSIC": {
+          "status": 0,
+          "price": 720,
+          "soldOutSince": "2026-12-03T19:05:30.904Z"
+        },
+        "PGND|44794|20261220|RECLINER": {
+          "status": 0,
+          "price": 1120,
+          "soldOutSince": "2026-11-23T05:10:53.658Z"
+        },
+        "PGND|44794|20261220|PRIME": {
+          "status": 0,
+          "price": 790,
+          "soldOutSince": "2026-12-03T19:05:30.904Z"
+        },
+        "PGND|44794|20261220|CLASSIC": {
+          "status": 0,
+          "price": 720,
+          "soldOutSince": "2026-12-03T19:05:30.904Z"
+        },
+        "PGND|44795|20261220|RECLINER": {
+          "status": 0,
+          "price": 1070,
+          "soldOutSince": "2026-11-23T05:10:53.658Z"
+        },
+        "PGND|44795|20261220|PRIME": {
+          "status": 0,
+          "price": 790,
+          "soldOutSince": "2026-12-03T19:05:30.904Z"
+        },
+        "PGND|44795|20261220|CLASSIC": {
+          "status": 0,
+          "price": 720,
+          "soldOutSince": "2026-12-03T19:05:30.904Z"
+        },
+        "PGND|44796|20261220|RECLINER": {
+          "status": 0,
+          "price": 1120,
+          "soldOutSince": "2026-11-23T05:10:53.658Z"
+        },
+        "PGND|44796|20261220|PRIME": {
+          "status": 0,
+          "price": 790,
+          "soldOutSince": "2026-12-03T19:05:30.904Z"
+        },
+        "PGND|44796|20261220|CLASSIC": {
+          "status": 0,
+          "price": 670,
+          "soldOutSince": "2026-12-03T19:05:30.904Z"
+        },
+        "PGND|44797|20261220|RECLINER": {
+          "status": 0,
+          "price": 1120,
+          "soldOutSince": "2026-12-01T15:26:21.578Z"
+        },
+        "PGND|44797|20261220|PRIME": {
+          "status": 0,
+          "price": 740,
+          "soldOutSince": "2026-12-03T19:05:30.904Z"
+        },
+        "PGND|44797|20261220|CLASSIC": {
+          "status": 0,
+          "price": 670,
+          "soldOutSince": "2026-12-03T19:05:30.904Z"
         },
         "PVVW|67332|20261217|PRIME ROWS": {
           "status": 0,
@@ -17444,7 +17460,7 @@
           "soldOutSince": "2026-11-24T05:48:50.356Z"
         }
       },
-      "lastCheckedAt": "2026-12-03T19:00:13.419Z",
+      "lastCheckedAt": "2026-12-03T19:26:23.096Z",
       "lastResult": "145 matching show(s), 0 change(s)"
     },
     "doomsday-ncr-district": {
@@ -18252,7 +18268,7 @@
     "doomsday-dtyn-pxl-bms": {
       "dates": [],
       "cats": {},
-      "lastCheckedAt": "2026-12-03T19:00:13.419Z",
+      "lastCheckedAt": "2026-12-03T19:26:23.096Z",
       "lastResult": "0 matching show(s), 0 change(s)"
     },
     "doomsday-dtyn-pxl-district": {
@@ -18265,7 +18281,7 @@
       "dates": [],
       "cats": {},
       "lastResult": "seats: 24 matching show(s) on BookMyShow, but District is unreadable from this network (no data), so seat maps can't be checked",
-      "lastCheckedAt": "2026-12-03T19:00:13.460Z"
+      "lastCheckedAt": "2026-12-03T19:26:23.121Z"
     },
     "doomsday-seats-noida-classes": {
       "dates": [
@@ -18307,12 +18323,12 @@
           "price": 2200,
           "soldOutSince": "2026-11-23T12:18:21.477Z"
         },
-        "DTYN|37477|20261217|XTRA LEGROOM": {
+        "DTYN|37477|20261217|PRIME": {
           "status": 0,
           "price": 1000,
           "soldOutSince": "2026-11-23T12:18:21.477Z"
         },
-        "DTYN|37477|20261217|PRIME": {
+        "DTYN|37477|20261217|XTRA LEGROOM": {
           "status": 0,
           "price": 1000,
           "soldOutSince": "2026-11-23T12:18:21.477Z"
@@ -18337,15 +18353,15 @@
           "price": 2200,
           "soldOutSince": "2026-11-23T12:18:21.477Z"
         },
-        "DTYN|37479|20261217|XTRA LEGROOM": {
-          "status": 0,
-          "price": 1000,
-          "soldOutSince": "2026-11-23T12:18:21.477Z"
-        },
         "DTYN|37479|20261217|PRIME": {
           "status": 0,
           "price": 1000,
           "soldOutSince": "2026-11-30T13:08:03.685Z"
+        },
+        "DTYN|37479|20261217|XTRA LEGROOM": {
+          "status": 0,
+          "price": 1000,
+          "soldOutSince": "2026-11-23T12:18:21.477Z"
         },
         "DTYN|37480|20261217|RECLINER": {
           "status": 0,
@@ -18394,12 +18410,12 @@
           "price": 2200,
           "soldOutSince": "2026-11-23T12:18:21.477Z"
         },
-        "DTYN|37482|20261218|PRIME": {
+        "DTYN|37482|20261218|XTRA LEGROOM": {
           "status": 0,
           "price": 1000,
           "soldOutSince": "2026-11-23T12:18:21.477Z"
         },
-        "DTYN|37482|20261218|XTRA LEGROOM": {
+        "DTYN|37482|20261218|PRIME": {
           "status": 0,
           "price": 1000,
           "soldOutSince": "2026-11-23T12:18:21.477Z"
@@ -18408,27 +18424,27 @@
           "status": 1,
           "price": 2200
         },
-        "DTYN|37483|20261218|PRIME": {
-          "status": 0,
-          "price": 1000,
-          "soldOutSince": "2026-11-23T12:18:21.477Z"
-        },
         "DTYN|37483|20261218|XTRA LEGROOM": {
           "status": 0,
           "price": 1000,
           "soldOutSince": "2026-11-23T16:09:00.924Z"
+        },
+        "DTYN|37483|20261218|PRIME": {
+          "status": 0,
+          "price": 1000,
+          "soldOutSince": "2026-11-23T12:18:21.477Z"
         },
         "DTYN|37484|20261218|RECLINER": {
           "status": 0,
           "price": 2200,
           "soldOutSince": "2026-11-23T12:18:21.477Z"
         },
-        "DTYN|37484|20261218|XTRA LEGROOM": {
+        "DTYN|37484|20261218|PRIME": {
           "status": 0,
           "price": 1000,
           "soldOutSince": "2026-11-23T12:18:21.477Z"
         },
-        "DTYN|37484|20261218|PRIME": {
+        "DTYN|37484|20261218|XTRA LEGROOM": {
           "status": 0,
           "price": 1000,
           "soldOutSince": "2026-11-23T12:18:21.477Z"
@@ -18438,14 +18454,14 @@
           "price": 2200,
           "soldOutSince": "2026-11-23T12:18:21.477Z"
         },
-        "DTYN|37485|20261218|XTRA LEGROOM": {
-          "status": 1,
-          "price": 1000
-        },
         "DTYN|37485|20261218|PRIME": {
           "status": 0,
           "price": 1000,
           "soldOutSince": "2026-12-02T16:28:44.435Z"
+        },
+        "DTYN|37485|20261218|XTRA LEGROOM": {
+          "status": 1,
+          "price": 1000
         },
         "DTYN|37530|20261219|RECLINER": {
           "status": 3,
@@ -18538,11 +18554,11 @@
           "status": 3,
           "price": 2200
         },
-        "DTYN|37531|20261220|PRIME": {
+        "DTYN|37531|20261220|XTRA LEGROOM": {
           "status": 3,
           "price": 1000
         },
-        "DTYN|37531|20261220|XTRA LEGROOM": {
+        "DTYN|37531|20261220|PRIME": {
           "status": 3,
           "price": 1000
         },
@@ -18551,41 +18567,41 @@
           "price": 2200,
           "soldOutSince": "2026-11-23T12:18:21.477Z"
         },
-        "DTYN|37491|20261220|PRIME": {
-          "status": 0,
-          "price": 1000,
-          "soldOutSince": "2026-11-23T12:18:21.477Z"
-        },
         "DTYN|37491|20261220|XTRA LEGROOM": {
           "status": 0,
           "price": 1000,
           "soldOutSince": "2026-11-26T20:28:12.447Z"
         },
+        "DTYN|37491|20261220|PRIME": {
+          "status": 0,
+          "price": 1000,
+          "soldOutSince": "2026-11-23T12:18:21.477Z"
+        },
         "DTYN|37492|20261220|RECLINER": {
           "status": 1,
           "price": 2200
-        },
-        "DTYN|37492|20261220|XTRA LEGROOM": {
-          "status": 0,
-          "price": 1000,
-          "soldOutSince": "2026-11-29T02:19:59.104Z"
         },
         "DTYN|37492|20261220|PRIME": {
           "status": 0,
           "price": 1000,
           "soldOutSince": "2026-11-25T08:43:52.782Z"
         },
+        "DTYN|37492|20261220|XTRA LEGROOM": {
+          "status": 0,
+          "price": 1000,
+          "soldOutSince": "2026-11-29T02:19:59.104Z"
+        },
         "DTYN|37493|20261220|RECLINER": {
           "status": 0,
           "price": 2200,
           "soldOutSince": "2026-11-24T05:48:50.356Z"
         },
-        "DTYN|37493|20261220|XTRA LEGROOM": {
+        "DTYN|37493|20261220|PRIME": {
           "status": 0,
           "price": 1000,
           "soldOutSince": "2026-11-23T12:18:21.477Z"
         },
-        "DTYN|37493|20261220|PRIME": {
+        "DTYN|37493|20261220|XTRA LEGROOM": {
           "status": 0,
           "price": 1000,
           "soldOutSince": "2026-11-23T12:18:21.477Z"
@@ -18595,15 +18611,15 @@
           "price": 2200,
           "soldOutSince": "2026-11-23T12:18:21.477Z"
         },
-        "DTYN|37494|20261220|XTRA LEGROOM": {
-          "status": 0,
-          "price": 1000,
-          "soldOutSince": "2026-11-23T12:18:21.477Z"
-        },
         "DTYN|37494|20261220|PRIME": {
           "status": 0,
           "price": 1000,
           "soldOutSince": "2026-12-02T22:37:57.116Z"
+        },
+        "DTYN|37494|20261220|XTRA LEGROOM": {
+          "status": 0,
+          "price": 1000,
+          "soldOutSince": "2026-11-23T12:18:21.477Z"
         },
         "DTYN|37495|20261220|RECLINER": {
           "status": 2,
@@ -18618,14 +18634,14 @@
           "price": 1000
         }
       },
-      "lastCheckedAt": "2026-12-03T19:00:13.419Z",
+      "lastCheckedAt": "2026-12-03T19:26:23.096Z",
       "lastResult": "24 matching show(s), 0 change(s)"
     }
   },
   "health": {
     "fails": 0,
     "warned": false,
-    "okStreak": 504
+    "okStreak": 505
   },
   "meta": {
     "lastSummary": "2026-12-03"
