@@ -17378,7 +17378,7 @@
         }
       },
       "lastCheckedAt": "2026-12-03T05:01:34.262Z",
-      "lastResult": "141 matching show(s), 0 change(s)"
+      "lastResult": "partial check, nothing compared (no data)"
     },
     "doomsday-ncr-district": {
       "dates": [
@@ -18179,26 +18179,26 @@
           "soldOutSince": "2026-11-24T05:48:50.356Z"
         }
       },
-      "lastCheckedAt": "2026-12-03T03:14:10.117Z",
-      "lastResult": "partial check, nothing compared (no data)"
+      "lastCheckedAt": "2026-12-03T05:27:50.061Z",
+      "lastResult": "20 matching show(s), 0 change(s)"
     },
     "doomsday-dtyn-pxl-bms": {
       "dates": [],
       "cats": {},
       "lastCheckedAt": "2026-12-03T05:01:34.262Z",
-      "lastResult": "0 matching show(s), 0 change(s)"
+      "lastResult": "partial check, nothing compared (no data)"
     },
     "doomsday-dtyn-pxl-district": {
       "dates": [],
       "cats": {},
-      "lastCheckedAt": "2026-12-03T03:14:10.117Z",
-      "lastResult": "partial check, nothing compared (no data)"
+      "lastCheckedAt": "2026-12-03T05:27:50.061Z",
+      "lastResult": "0 matching show(s), 0 change(s)"
     },
     "doomsday-seats-noida": {
       "dates": [],
       "cats": {},
-      "lastResult": "seats: 20 matching show(s) on BookMyShow, but District is unreadable from this network (no data), so seat maps can't be checked",
-      "lastCheckedAt": "2026-12-03T05:01:34.297Z"
+      "lastResult": "seats: BookMyShow unreadable (no data)",
+      "lastCheckedAt": "2026-12-03T05:27:50.077Z"
     },
     "doomsday-seats-noida-classes": {
       "dates": [
@@ -18506,13 +18506,13 @@
         }
       },
       "lastCheckedAt": "2026-12-03T05:01:34.262Z",
-      "lastResult": "20 matching show(s), 0 change(s)"
+      "lastResult": "partial check, nothing compared (no data)"
     }
   },
   "health": {
     "fails": 0,
     "warned": false,
-    "okStreak": 473
+    "okStreak": 474
   },
   "meta": {
     "lastSummary": "2026-12-02"
