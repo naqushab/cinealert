@@ -18459,7 +18459,7 @@
       "dates": [],
       "cats": {},
       "lastResult": "seats: 6 matching show(s) on BookMyShow, but District is unreadable from this network (no data), so seat maps can't be checked",
-      "lastCheckedAt": "2026-12-04T18:47:04.799Z"
+      "lastCheckedAt": "2026-12-04T19:13:47.301Z"
     },
     "doomsday-seats-noida-classes": {
       "dates": [
@@ -18814,7 +18814,7 @@
     }
   },
   "health": {
-    "fails": 8,
+    "fails": 9,
     "warned": true,
     "okStreak": 0
   },
