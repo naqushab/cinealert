@@ -17637,7 +17637,7 @@
         }
       },
       "lastCheckedAt": "2026-12-04T13:00:19.012Z",
-      "lastResult": "partial check, nothing compared (NCR|ET00526366|: skipped (blocked earlier))"
+      "lastResult": "partial check, nothing compared (no data)"
     },
     "doomsday-ncr-district": {
       "dates": [
@@ -18440,26 +18440,26 @@
           "soldOutSince": "2026-11-24T05:48:50.356Z"
         }
       },
-      "lastCheckedAt": "2026-12-04T12:07:31.918Z",
-      "lastResult": "partial check, nothing compared (no data)"
+      "lastCheckedAt": "2026-12-04T14:45:51.525Z",
+      "lastResult": "20 matching show(s), 0 change(s)"
     },
     "doomsday-dtyn-pxl-bms": {
       "dates": [],
       "cats": {},
       "lastCheckedAt": "2026-12-04T13:00:19.012Z",
-      "lastResult": "partial check, nothing compared (NCR|ET00526366|: skipped (blocked earlier))"
+      "lastResult": "partial check, nothing compared (no data)"
     },
     "doomsday-dtyn-pxl-district": {
       "dates": [],
       "cats": {},
-      "lastCheckedAt": "2026-12-04T12:07:31.918Z",
-      "lastResult": "partial check, nothing compared (no data)"
+      "lastCheckedAt": "2026-12-04T14:45:51.525Z",
+      "lastResult": "0 matching show(s), 0 change(s)"
     },
     "doomsday-seats-noida": {
       "dates": [],
       "cats": {},
-      "lastResult": "seats: 6 matching show(s) on BookMyShow, but District is unreadable from this network (no data), so seat maps can't be checked",
-      "lastCheckedAt": "2026-12-04T14:19:14.670Z"
+      "lastResult": "seats: BookMyShow unreadable (no data)",
+      "lastCheckedAt": "2026-12-04T14:45:51.554Z"
     },
     "doomsday-seats-noida-classes": {
       "dates": [
@@ -18810,13 +18810,13 @@
         }
       },
       "lastCheckedAt": "2026-12-04T13:00:19.012Z",
-      "lastResult": "partial check, nothing compared (NCR|ET00526366|: skipped (blocked earlier))"
+      "lastResult": "partial check, nothing compared (no data)"
     }
   },
   "health": {
-    "fails": 3,
-    "warned": true,
-    "okStreak": 0
+    "fails": 0,
+    "warned": false,
+    "okStreak": 1
   },
   "meta": {
     "lastSummary": "2026-12-03"
