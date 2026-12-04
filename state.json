@@ -17588,7 +17588,7 @@
         }
       },
       "lastCheckedAt": "2026-12-04T11:40:55.477Z",
-      "lastResult": "161 matching show(s), 0 change(s)"
+      "lastResult": "partial check, nothing compared (no data)"
     },
     "doomsday-ncr-district": {
       "dates": [
@@ -17603,7 +17603,7 @@
           "price": 1900
         },
         "D1024358|37624|20261217|PRIME": {
-          "status": 2,
+          "status": 1,
           "price": 2050
         },
         "D1024358|37625|20261217|CLASSIC": {
@@ -18391,26 +18391,26 @@
           "soldOutSince": "2026-11-24T05:48:50.356Z"
         }
       },
-      "lastCheckedAt": "2026-12-04T09:51:57.400Z",
-      "lastResult": "partial check, nothing compared (no data)"
+      "lastCheckedAt": "2026-12-04T12:07:31.918Z",
+      "lastResult": "20 matching show(s), 0 change(s)"
     },
     "doomsday-dtyn-pxl-bms": {
       "dates": [],
       "cats": {},
       "lastCheckedAt": "2026-12-04T11:40:55.477Z",
-      "lastResult": "0 matching show(s), 0 change(s)"
+      "lastResult": "partial check, nothing compared (no data)"
     },
     "doomsday-dtyn-pxl-district": {
       "dates": [],
       "cats": {},
-      "lastCheckedAt": "2026-12-04T09:51:57.400Z",
-      "lastResult": "partial check, nothing compared (no data)"
+      "lastCheckedAt": "2026-12-04T12:07:31.918Z",
+      "lastResult": "0 matching show(s), 0 change(s)"
     },
     "doomsday-seats-noida": {
       "dates": [],
       "cats": {},
-      "lastResult": "seats: 24 matching show(s) on BookMyShow, but District is unreadable from this network (no data), so seat maps can't be checked",
-      "lastCheckedAt": "2026-12-04T11:40:55.522Z"
+      "lastResult": "seats: BookMyShow unreadable (no data)",
+      "lastCheckedAt": "2026-12-04T12:07:31.934Z"
     },
     "doomsday-seats-noida-classes": {
       "dates": [
@@ -18762,13 +18762,13 @@
         }
       },
       "lastCheckedAt": "2026-12-04T11:40:55.477Z",
-      "lastResult": "24 matching show(s), 0 change(s)"
+      "lastResult": "partial check, nothing compared (no data)"
     }
   },
   "health": {
     "fails": 0,
     "warned": false,
-    "okStreak": 540
+    "okStreak": 541
   },
   "meta": {
     "lastSummary": "2026-12-03"
