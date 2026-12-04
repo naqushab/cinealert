@@ -17637,7 +17637,7 @@
         }
       },
       "lastCheckedAt": "2026-12-04T13:00:19.012Z",
-      "lastResult": "partial check, nothing compared (NCR|ET00526289|: skipped (blocked earlier))"
+      "lastResult": "partial check, nothing compared (NCR|ET00526366|20261218: skipped (blocked earlier))"
     },
     "doomsday-ncr-district": {
       "dates": [
@@ -18441,25 +18441,25 @@
         }
       },
       "lastCheckedAt": "2026-12-04T22:24:17.421Z",
-      "lastResult": "20 matching show(s), 0 change(s)"
+      "lastResult": "partial check, nothing compared (no data)"
     },
     "doomsday-dtyn-pxl-bms": {
       "dates": [],
       "cats": {},
       "lastCheckedAt": "2026-12-04T13:00:19.012Z",
-      "lastResult": "partial check, nothing compared (NCR|ET00526289|: skipped (blocked earlier))"
+      "lastResult": "partial check, nothing compared (NCR|ET00526366|20261218: skipped (blocked earlier))"
     },
     "doomsday-dtyn-pxl-district": {
       "dates": [],
       "cats": {},
       "lastCheckedAt": "2026-12-04T22:24:17.421Z",
-      "lastResult": "0 matching show(s), 0 change(s)"
+      "lastResult": "partial check, nothing compared (no data)"
     },
     "doomsday-seats-noida": {
       "dates": [],
       "cats": {},
-      "lastResult": "seats: 6 show(s), 6 seat map(s) read, 6 unreadable, 0 new hit(s)",
-      "lastCheckedAt": "2026-12-04T22:26:33.771Z"
+      "lastResult": "seats: 6 matching show(s) on BookMyShow, but District is unreadable from this network (no data), so seat maps can't be checked",
+      "lastCheckedAt": "2026-12-04T22:51:09.565Z"
     },
     "doomsday-seats-noida-classes": {
       "dates": [
@@ -18810,13 +18810,13 @@
         }
       },
       "lastCheckedAt": "2026-12-04T13:00:19.012Z",
-      "lastResult": "partial check, nothing compared (NCR|ET00526289|: skipped (blocked earlier))"
+      "lastResult": "partial check, nothing compared (NCR|ET00526366|20261218: skipped (blocked earlier))"
     }
   },
   "health": {
-    "fails": 0,
+    "fails": 1,
     "warned": false,
-    "okStreak": 1
+    "okStreak": 0
   },
   "meta": {
     "lastSummary": "2026-12-04"
