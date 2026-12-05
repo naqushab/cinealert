@@ -18441,7 +18441,7 @@
         }
       },
       "lastCheckedAt": "2026-12-05T02:26:57.863Z",
-      "lastResult": "20 matching show(s), 0 change(s)"
+      "lastResult": "partial check, nothing compared (no data)"
     },
     "doomsday-dtyn-pxl-bms": {
       "dates": [],
@@ -18453,13 +18453,13 @@
       "dates": [],
       "cats": {},
       "lastCheckedAt": "2026-12-05T02:26:57.863Z",
-      "lastResult": "0 matching show(s), 0 change(s)"
+      "lastResult": "partial check, nothing compared (no data)"
     },
     "doomsday-seats-noida": {
       "dates": [],
       "cats": {},
-      "lastResult": "seats: 6 show(s), 6 seat map(s) read, 6 unreadable, 0 new hit(s)",
-      "lastCheckedAt": "2026-12-05T02:29:13.291Z"
+      "lastResult": "seats: 6 matching show(s) on BookMyShow, but District is unreadable from this network (no data), so seat maps can't be checked",
+      "lastCheckedAt": "2026-12-05T02:53:09.215Z"
     },
     "doomsday-seats-noida-classes": {
       "dates": [
@@ -18814,9 +18814,9 @@
     }
   },
   "health": {
-    "fails": 0,
+    "fails": 1,
     "warned": false,
-    "okStreak": 1
+    "okStreak": 0
   },
   "meta": {
     "lastSummary": "2026-12-04"
