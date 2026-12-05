@@ -1,8 +1,15 @@
 {
-  "offset": 947625426,
+  "offset": 947625436,
   "nextId": 1,
   "watches": [],
-  "paused": [],
+  "paused": [
+    "doomsday-seats-noida",
+    "doomsday-dtyn-pxl-district",
+    "doomsday-seats-noida-classes",
+    "doomsday-ncr-district",
+    "doomsday-ncr-imax",
+    "doomsday-dtyn-pxl-bms"
+  ],
   "drafts": {},
   "muted": {},
   "lastUrl": {},
